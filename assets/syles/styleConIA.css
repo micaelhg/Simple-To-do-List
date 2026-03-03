@@ -1,0 +1,165 @@
+﻿:root {
+  --bg-a: #eef3fb;
+  --bg-b: #dce7f7;
+  --card: rgba(255, 255, 255, 0.62);
+  --card-strong: rgba(255, 255, 255, 0.78);
+  --stroke: rgba(148, 163, 184, 0.35);
+  --text: #1e293b;
+  --muted: #475569;
+  --accent: #0ea5e9;
+  --accent-strong: #0284c7;
+  --shadow: 0 10px 28px rgba(15, 23, 42, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--bg-a), var(--bg-b));
+  padding: clamp(16px, 3vw, 32px);
+  display: grid;
+  gap: 14px;
+}
+
+header,
+.containerNuevaTarea,
+.containerInfo,
+.ContainerTareas {
+  background: linear-gradient(160deg, var(--card-strong), var(--card));
+  border: 1px solid var(--stroke);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+}
+
+header h1 {
+  font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+  margin-bottom: 8px;
+}
+
+header p {
+  color: var(--muted);
+}
+
+.containerNuevaTarea {
+  display: grid;
+  grid-template-columns: 1fr minmax(180px, 2fr) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+}
+
+.containerNuevaTarea p {
+  font-weight: 600;
+  color: var(--muted);
+}
+
+input[type="text"] {
+  width: 100%;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: rgba(255, 255, 255, 0.86);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 0.98rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.16);
+}
+
+.btn {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+  background: var(--accent-strong);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.containerInfo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px;
+}
+
+.containerInfo p {
+  color: var(--muted);
+}
+
+.containerInfo span {
+  color: var(--text);
+  font-weight: 700;
+}
+
+.ContainerTareas {
+  padding: 12px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.72);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+tr:first-child td {
+  font-size: 0.84rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #334155;
+  background: rgba(226, 232, 240, 0.7);
+}
+
+td {
+  padding: 10px 8px;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+@media (max-width: 760px) {
+  .containerNuevaTarea {
+    grid-template-columns: 1fr;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .containerInfo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

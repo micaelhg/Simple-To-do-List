@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+<!--     <link rel="stylesheet" href="./assets/syles/styleConIa.css">
+ --></head>
+<body>
+    <header>
+        <h1>Simple To-do List</h1>
+        <p>¡Apuntar tareas es simple!</p>
+    </header>
+        
+    <main>
+        <div class="containerNuevaTarea">
+            <p>Nueva Tarea</p>
+            <input type="text" id="tareaInput">
+            <button class="btn" id="btnAgregar">Agregar</button>
+        </div>
+
+        <div class="containerMain">
+            <div class="containerInfo">
+                <p>Total: <span id="totalTareas"> </span> </p>
+                <p>Tareas realizadas: <span id="totalTareas"> </span> </p>
+            </div>
+            <div class="ContainerTareas">
+                <table>
+                    <tr>
+                        <td>ID</td>
+                        <td>Tarea</td>
+                        <td>Completado</td>
+                        <td>Acciones</td>
+                    </tr>
+                    <nav id="listaTareas">
+                       <!--  <tr>
+                            <td>3</td>
+                            <td>Hacer la cama</td>
+                            <td>True</td>
+                            <td>Eliminar</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Hacer la cama</td>
+                            <td>True</td>
+                            <td>Eliminar</td> -->
+                        </tr>
+                    </nav>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+
+    </footer>
+
+    <script src="./assets/js/index.js"></script>
+</body>
+</html>
